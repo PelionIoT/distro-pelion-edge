@@ -1,3 +1,12 @@
+edge-proxy-l4 (1.5.0-2) stable; urgency=medium
+
+  * Listen for local clients on 127.0.0.1:8081 instead of 0.0.0.0:8081.
+    edge-proxy adds the gateway's device certificate to everything it
+    forwards, so only programs on the gateway itself (myriagent) may use
+    it. Pods and hosts on the factory network can no longer reach it.
+
+ -- Izuma Networks <maintainer@izumanetworks.com>  Tue, 22 Dec 2026 00:00:00 +0000
+
 edge-proxy-l4 (1.5.0-1) stable; urgency=medium
 
   * Initial release, split from edge-proxy so the KaaS package stays on

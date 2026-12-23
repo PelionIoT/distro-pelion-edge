@@ -68,7 +68,7 @@ exec /usr/bin/edge-proxy \
     ${ARGS} \
     -tunnel-uri=ws://gateways.local$EDGE_PROXY_URI_RELATIVE_PATH \
     -http-tunnel-listen=gateways.local:18889 \
-    -proxy-listen=0.0.0.0:8081 \
+    -proxy-listen=127.0.0.1:8081 \
     -use-l4-proxy=true \
     -cert-strategy=tpm \
     -cert-strategy-options=socket=/tmp/edge.sock \
